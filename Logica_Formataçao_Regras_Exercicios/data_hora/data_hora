@@ -1,0 +1,49 @@
+data hora, conceito de calendario e fuso horario em java
+
+data local = possui data em DD/MM/AAAA mas sem horas (inclui fuso horario), em caso de datas de nascimento simples,
+ou dia de aniversario.
+
+data global = possui data supracitado, incluindo hora com fuso horario, pode ser usado em caso de registro de compras,
+obitos, vendas, etc...
+
+fuso horario = greenwich mean time
+horario sw londres
+horario do padrão utc
+tambem chamado de Z
+
+para demais fuso horarios são chamados de gmt-? (? é a definir com numero ) seria o horario de diferença 
+referente ao Z (horario de londres).
+por exemplo - horario de SP é GMT-3 ou seja, 3 horas a menos do horario de Londres, para demais locais é a msm coisa.
+
+PADRÃI ISO 8601
+
+*padrão de imprimir horarios*
+
+data-[hora] (entre [] seria algo opcional) local: 
+
+2022-07-21
+2022-07-21T14:52 
+
+data-hora global
+
+2022-07-23T14:52Z (repare no Z do final, indicando horario de Londres).
+2022-07-23T14:52-03:00 (indica um local diferente de Londres, o - e logo apos um horario, indica nesse cenario,
+horario dde SP).
+
+INSTACIAÇÃO
+
+DATA HORA LOCAL
+LocalDate (apenas DD/MM/AAAA)
+LocalDateTime ( supracitado com horas )
+
+DATA HORA GLOBAL
+Instant (mostrar hora atual)
+
+DURAÇÃO
+Duration (duração de um tempo A a um tempo B)
+
+OUTROS
+Zoneld
+ChronoUnit
+DateTimeFormatter ( converte texto personalizado em objeto tipo data ). é uma classe, precisa ser instanciada.
+https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html (vizualizar os tipos de formatação para a classe supracitado)

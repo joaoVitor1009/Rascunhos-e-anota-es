@@ -1,0 +1,6 @@
+ é um recurso de uma classe, onde se pode usar os mesmo nomes mas com diferentes parametros 
+ 
+     um construtor padrão, onde ele inicializa todos os atributos da classe com valores 0
+	 ele mantem os atributos solidos, ja que por sua vez quando se inicializa um construtor personalizado,
+	 ou seja, aqueles que recebem parametros, o construtor padrão do java para de ser utilizado,
+	 isso é de importancia para se manter os atributos solidos e constantes ate o final, ele se enquadra como sobrecarga

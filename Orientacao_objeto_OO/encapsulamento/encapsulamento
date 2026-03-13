@@ -1,0 +1,10 @@
+é um recurso usado para assegurar a integridade do programa, ele esconde detalhes de implementação como atributos
+metodos void... expondo apenas operações seguras para o usuario utilizar.
+
+regra de ouro: o objeto deve sempre estar em estado consistente a propria classe deve garantir isso.
+
+REGRA PADRÃO JAVA, NENHUM ATRIBUTO DE UMA CLASSE DEVE SER PUBLIC OU PODE SER ACESSADA, DEVESSE SEMPRE USAR
+PRIVATE E APENAS PODEM SER ACESSADAS POR MEIO DE GET E SET
+
+GET ACESSA
+SET MODIFICA

@@ -1,0 +1,26 @@
+é uma operação especial da classe, que executa no momento da instanciação do objeto : new "..."();
+
+usados para iniciar valores dos atributos
+
+permite ou obriga que o objeto receba dados nos atributos
+
+construtor não possui metodo de retorno... na classe ele se encontra no topo e recebe o mesmo nome da classe
+
+normalemnte os construtores recebe em seu parametro os atributos da classe com os mesmos nomes
+
+nele se atribui os valores da classe com o dos parametro, exemplo:
+
+public class Produto {
+
+public String nome;
+public double preço;
+public int quantidade;
+
+public Produto (String nome, double preço, int quantidade){
+
+this.nome = nome; // os this são os atributos da classe, veja que eles são igualados aos os do parametro.
+this.preço = preço;
+this.quantidade = quantidade;
+
+}
+}

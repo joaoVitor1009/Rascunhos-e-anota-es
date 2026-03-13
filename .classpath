@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-22">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="Logica_Formataçao_Regras_Exercicios"/>
+	<classpathentry kind="src" path="Orientacao_objeto_OO"/>
+	<classpathentry kind="src" path="loja_OO"/>
+	<classpathentry kind="src" path="exercicio_1_OO"/>
+	<classpathentry kind="src" path="exercicio_2_OO"/>
+	<classpathentry kind="src" path="exercicio_3_OO"/>
+	<classpathentry kind="src" path="membro_estatico_circulo"/>
+	<classpathentry kind="src" path="membro_estatico_dollar_exercicio"/>
+	<classpathentry kind="src" path="Construtor"/>
+	<classpathentry kind="src" path="Sobrecarga"/>
+	<classpathentry kind="src" path="encapsulamento"/>
+	<classpathentry kind="src" path="Exercicio_Banco_CSE"/>
+	<classpathentry kind="src" path="Vetores_arrays"/>
+	<classpathentry kind="src" path="vetor_exercicio_alturas_3"/>
+	<classpathentry kind="src" path="exercicio_arrays"/>
+	<classpathentry kind="src" path="exercicio_9_vetor_aprovados"/>
+	<classpathentry kind="src" path="exercicio_10_vetor_mais_velho"/>
+	<classpathentry kind="src" path="exercicio_11_vetor_dados_pessoas"/>
+	<classpathentry kind="src" path="matiz"/>
+	<classpathentry kind="src" path="Enumeração"/>
+	<classpathentry kind="src" path="Composição"/>
+	<classpathentry kind="src" path="stringBuilder"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

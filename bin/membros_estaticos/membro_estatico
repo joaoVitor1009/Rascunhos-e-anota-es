@@ -1,0 +1,5 @@
+ membros estaticos são chamados apartir do nome da classe, eles não dependem de instancia para
+ ser iniciados.
+ 
+ diferença entre membros estaticos e membros comuns: para cada membro comum é criado um espaço na memoria,
+ membros estaticos não necessitam de objetos para serem chamados.
